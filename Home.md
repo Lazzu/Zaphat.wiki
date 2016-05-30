@@ -31,6 +31,8 @@ This is a list of the intended features of the engine. Green text features have 
 * Scripting
     * C# scripting
     * Run-time compilation and debug support
+* Editor
+    * This is a huge project itself, features will be listed whenever planning goes that far
 
 ## Roadmap
 
