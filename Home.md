@@ -54,3 +54,4 @@ The next things to implement would be:
 
 1. Vertex buffer objects and index buffer objects and such
 2. Shader support
+3. Support for multiple cameras
