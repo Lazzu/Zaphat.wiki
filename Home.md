@@ -26,6 +26,8 @@ This is a list of the intended features of the engine. Green text features have 
     * Forward 3D rendering pipeline
     * Deferred 3D rendering pipeline
     * 2D rendering pipeline
+* Computing
+    * GPGPU Features
 * Audio
 * Input
 * Scripting
