@@ -14,7 +14,7 @@ The goal of this project is to create an open source game engine for anyone to u
 
 ## Features
 
-This is a list of the intended features of the engine. Green text features have been done, and yellow text features are partially done.
+This is a list of the intended features of the engine. *Italics* text features have been done, and **bold** text features are partially done.
 
 * Assets
     * Mesh loading with Assimp.NET
@@ -25,7 +25,7 @@ This is a list of the intended features of the engine. Green text features have 
     * Asset packages for releasing
 * Rendering
     * General rendering related features
-        * Buffers (vbo, ebo, ubo, pbo, fbo, etc)
+        * **Buffers (vbo, ebo, ubo, pbo, fbo, etc)**
         * Shaders
         * Instancing
         * Skeletal animation
