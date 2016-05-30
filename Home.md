@@ -10,7 +10,8 @@ This project started at Assembly Summer 2014 as a project called [Hatzap](https:
 
 ## Goal
 
-The goal of this project is to create an open source game engine for anyone to use for free.
+The goal of this project is to create an open source game engine for anyone to use for free. Target OpenGL version at this point is 3.3, but I might add some newer features in future. Anyway, I am not designing it to support multiple different renderers (i.e. OpenGL, OpenGL ES, DirectX all in one engine).
+
 ## Features
 
 This is a list of the intended features of the engine. Green text features have been done, and yellow text features are partially done.
@@ -23,6 +24,17 @@ This is a list of the intended features of the engine. Green text features have 
     * Asset management
     * Asset packages for releasing
 * Rendering
+    * General rendering related features
+        * Buffers (vbo, ebo, ubo, pbo, fbo, etc)
+        * Shaders
+        * Instancing
+        * Skeletal animation
+        * Animation blending
+        * Render targets
+        * Multiple cameras
+        * Different scene managers
+            * Simple hierarchy (like Unity)
+            * Quad-/Octree spatial partitioning
     * Forward 3D rendering pipeline
     * Deferred 3D rendering pipeline
     * 2D rendering pipeline
@@ -39,3 +51,6 @@ This is a list of the intended features of the engine. Green text features have 
 ## Roadmap
 
 The next things to implement would be:
+
+1. Vertex buffer objects and index buffer objects and such
+2. Shader support
