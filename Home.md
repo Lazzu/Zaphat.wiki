@@ -20,6 +20,8 @@ This is a list of the intended features of the engine. Green text features have 
     * Texture loading with some library
     * Shader loading, maybe with some library or roll my own stuff
     * Audio loading with some library
+    * Asset management
+    * Asset packages for releasing
 * Rendering
     * Forward 3D rendering pipeline
     * Deferred 3D rendering pipeline
