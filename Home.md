@@ -28,7 +28,7 @@ This is a list of the intended features of the engine. There can and most likely
 * Rendering
     * General rendering related features
         * **Buffers (vbo, ebo, ubo, pbo, fbo, etc)**
-        * Shaders
+        * **Shaders**
         * Instancing
         * Skeletal animation
         * Animation blending
